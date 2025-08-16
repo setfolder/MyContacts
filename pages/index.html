@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+<title>My Contacts</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contacts organizer" />
+  <meta name="keywords" content="contacts, organizer" />
+  <meta name="robots" content="index, follow, archive" />
+  <link rel="shortcut icon" href="pic/favicon.ico" />
+  <link rel="stylesheet" href="css.css" type="text/css" />
+  <script src="scr.js" defer></script>
+</head>
+<body>
+
+    <h1>My Contacts</h1>
+
+    <table id="output" border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Company</th>
+                <th>Position</th>
+                <th>Email</th>
+                <th>Address</th>
+                <th>Date</th>
+                <th class="outputButtons"><img src="pic/plus.png" alt="+" id="btnAddContact"></th>
+            </tr>
+        </thead>
+        <tbody id="contacts"></tbody>
+    </table>
+
+</body>
+
+<fieldset id="addContact" class="dialog">
+    <h1>Add a contact</h1>
+    <form id="contactForm" class="grid">
+        <span>Name:</span> <input type="text" id="name" required>
+        <span>Phone:</span> <input type="text" id="phone">
+        <span>Company:</span> <input type="text" id="company">
+        <span>Position:</span> <input type="text" id="position">
+        <span>Email:</span> <input type="text" id="email">
+        <span>Address:</span> <input type="text" id="address">
+        <span>Date:</span> <input type="text" id="date">
+        <span></span>
+        <div>
+            <button type="submit" id="addContactSave">Save</button>
+            <button type="reset" id="addContactCancel">Cancel</button>
+        </div>
+    </form>
+</fieldset>
+
+<!-- Context menu -->
+<div id="contextMenu">
+    <div id="deleteRecord">Delete Record</div>
+    <div id="editRecord">Edit Record</div>
+</div>
+
+<!-- Edit Record Form -->
+<div id="editForm" class="dialog grid2">
+    <span>Name:</span> <input type="text" id="editName">
+    <span>Phone:</span> <input type="text" id="editPhone">
+    <span>Company:</span> <input type="text" id="editCompany">
+    <span>Position:</span> <input type="text" id="editPosition">
+    <span>Email:</span> <input type="text" id="editEmail">
+    <span>Address:</span> <input type="text" id="editAddress">
+    <span>Date:</span> <input type="text" id="editDate">
+    <span></span>
+    <div>
+        <button id="saveEdit">Save</button>
+        <button id="cancelEdit">Cancel</button>
+    </div>
+</div>
+
+</html>

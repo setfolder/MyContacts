@@ -1,0 +1,16 @@
+{
+  "name": "mycontacts",
+  "version": "1.0.0",
+  "description": "My contacts database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["contacts"],
+  "author": "Serhii Voznytsia",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0",
+    "sqlite3": "^5.1.7"
+  }
+}
