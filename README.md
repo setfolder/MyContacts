@@ -8,3 +8,5 @@ To edit and delete the desired contact, use the mouse context menu.
 
 **Install:**  
 npm i
+
+Installed instance: https://mycontacts-rn6g.onrender.com
